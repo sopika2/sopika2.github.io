@@ -39,7 +39,6 @@ const CATEGORIES = [
 ];
 const CONTACT = [
   { label: "Email me", url: "mailto:saekoto@niijimasisters.com" },
-  { label: "Hire me on Upwork", url: "https://www.upwork.com/freelancers/~01c4aba6ba5184e3e6" },
   { label: "GitHub", url: "https://github.com/sopika2" },
   { label: "Apify Store", url: "https://apify.com/saekoto" },
 ];

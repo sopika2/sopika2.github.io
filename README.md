@@ -25,4 +25,4 @@ Push this repository to GitHub as `sopika2.github.io`, then in Settings → Page
 
 - The three mods have no Nexus links yet; add a `link: on Nexus Mods | <url>` line to each.
 - Years for the mods are guesses.
-- Add an email or Upwork link to `CONTACT` in `build.js` if you want one in the footer.
+- Contact links (email, GitHub, Apify) are in `CONTACT` in `build.js`.
