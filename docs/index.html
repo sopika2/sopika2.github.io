@@ -15,6 +15,7 @@
   <a class="brand" href="index.html">Saekoto</a>
   <nav><a href="#data">Data tools</a>
 <a href="#web">Web work</a>
+<a href="#servers">Self-hosting</a>
 <a href="#modding">Modding</a></nav>
 </header>
 <main>
@@ -26,7 +27,7 @@
 <a class="btn" href="https://www.upwork.com/freelancers/~01c4aba6ba5184e3e6">Hire me on Upwork</a>
 <a class="btn" href="https://github.com/sopika2">GitHub</a>
 <a class="btn" href="https://apify.com/saekoto">Apify Store</a></p>
-<ul class="stats"><li><strong>8</strong><span>live projects</span></li><li><strong>2</strong><span>data tools</span></li><li><strong>3</strong><span>web work</span></li><li><strong>4</strong><span>modding</span></li></ul>
+<ul class="stats"><li><strong>11</strong><span>live projects</span></li><li><strong>2</strong><span>data tools</span></li><li><strong>3</strong><span>web work</span></li><li><strong>2</strong><span>self-hosting</span></li><li><strong>4</strong><span>modding</span></li></ul>
 </section>
 <section id="data" class="cat-data">
 <div class="sec-head">
@@ -55,15 +56,23 @@
 <section id="web" class="cat-web">
 <div class="sec-head">
   <h2>Web work</h2>
-  <p class="blurb">Self-hosted apps and sites, built for one user and kept running.</p>
+  <p class="blurb">Web apps and sites, from a dependency-free Node server to full-stack Next.js.</p>
 </div>
 <ul class="grid">
   <li class="card cat-web">
-    <a class="card-link" href="niijima-network.html">
+    <a class="card-link" href="creator-site.html">
       <span class="when">since 2026</span>
-      <span class="card-title">Niijima Network</span>
-      <span class="card-sum">A set of self-hosted personal sites on one domain, sharing one design package and a live status page.</span>
-      <ul class="tags"><li>Node</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+      <span class="card-title">Creator Site</span>
+      <span class="card-sum">A full-stack Next.js site with an admin area, visitor analytics and push notifications, self-hosted on my home server.</span>
+      <ul class="tags"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>MariaDB</li><li>Web Push</li></ul>
+    </a>
+  </li>
+  <li class="card cat-web">
+    <a class="card-link" href="neilareacts.html">
+      <span class="when">since 2025</span>
+      <span class="card-title">NeilaReacts</span>
+      <span class="card-sum">A private streaming server in one dependency-free Node file, with GPU transcoding on a ten-year-old laptop.</span>
+      <ul class="tags"><li>Node</li><li>ffmpeg</li><li>VAAPI</li><li>HLS</li><li>Service Worker</li></ul>
     </a>
   </li>
   <li class="card cat-web">
@@ -74,12 +83,28 @@
       <ul class="tags"><li>Node</li><li>Service Worker</li><li>EPUB</li><li>CBZ</li></ul>
     </a>
   </li>
-  <li class="card cat-web retired">
-    <a class="card-link" href="neilareacts.html">
-      <span class="when">2025 – 2026, retired</span>
-      <span class="card-title">NeilaReacts</span>
-      <span class="card-sum">A self-hosted media server for films and shows, retired.</span>
-      <ul class="tags"><li>Node</li><li>HTML</li><li>JavaScript</li></ul>
+</ul>
+</section>
+<section id="servers" class="cat-servers">
+<div class="sec-head">
+  <h2>Self-hosting</h2>
+  <p class="blurb">Servers I run myself: containers, tunnels and updates that look after themselves.</p>
+</div>
+<ul class="grid">
+  <li class="card cat-servers">
+    <a class="card-link" href="niijima-network.html">
+      <span class="when">since 2026</span>
+      <span class="card-title">Niijima Network</span>
+      <span class="card-sum">A Persona 5–themed hub of sixteen self-hosted services on one domain, all in Docker behind Traefik and a Cloudflare Tunnel.</span>
+      <ul class="tags"><li>Docker</li><li>Traefik</li><li>Cloudflare Tunnel</li><li>Node</li><li>Matrix Synapse</li><li>Outline</li><li>Zipline</li><li>Uptime Kuma</li></ul>
+    </a>
+  </li>
+  <li class="card cat-servers">
+    <a class="card-link" href="home-server.html">
+      <span class="when">since 2025</span>
+      <span class="card-title">Home Server</span>
+      <span class="card-sum">A ten-year-old ThinkPad running Linux Mint that serves my sites, my media and the whole Niijima stack, and updates itself.</span>
+      <ul class="tags"><li>Linux Mint</li><li>systemd</li><li>Docker</li><li>Cloudflare Tunnel</li><li>rclone</li><li>Bash</li><li>Plex</li></ul>
     </a>
   </li>
 </ul>

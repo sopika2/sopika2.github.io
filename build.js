@@ -33,7 +33,8 @@ const INTRO =
   "I build small, sharp tools: bulk checkers that turn a list of domains into clean rows, audits that document a whole website in one run, apps I host myself, and mods people still download. Available for freelance work.";
 const CATEGORIES = [
   { key: "data", title: "Data tools", blurb: "Checkers, audits and collection jobs for people who need clean rows, not raw pages." },
-  { key: "web", title: "Web work", blurb: "Self-hosted apps and sites, built for one user and kept running." },
+  { key: "web", title: "Web work", blurb: "Web apps and sites, from a dependency-free Node server to full-stack Next.js." },
+  { key: "servers", title: "Self-hosting", blurb: "Servers I run myself: containers, tunnels and updates that look after themselves." },
   { key: "modding", title: "Modding", blurb: "Game mods published on Nexus Mods under the name saekoto." },
 ];
 const CONTACT = [

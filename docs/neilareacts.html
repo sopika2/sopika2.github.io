@@ -15,22 +15,25 @@
   <a class="brand" href="index.html">Saekoto</a>
   <nav><a href="index.html#data">Data tools</a>
 <a href="index.html#web">Web work</a>
+<a href="index.html#servers">Self-hosting</a>
 <a href="index.html#modding">Modding</a></nav>
 </header>
 <main>
 <article class="cat-web">
 <p class="crumb"><a href="index.html#web">Web work</a></p>
 <h1>NeilaReacts</h1>
-<p class="lede">A self-hosted media server for films and shows, retired.</p>
+<p class="lede">A private streaming server in one dependency-free Node file, with GPU transcoding on a ten-year-old laptop.</p>
 <dl class="facts">
-  <div><dt>Status</dt><dd>Retired</dd></div>
-  <div><dt>Years</dt><dd>2025 – 2026</dd></div>
+  <div><dt>Status</dt><dd>Live</dd></div>
+  <div><dt>Years</dt><dd>2025 – now</dd></div>
   <div><dt>Category</dt><dd>Web work</dd></div>
-  <div class="wide"><dt>Built with</dt><dd><ul class="tags"><li>Node</li><li>HTML</li><li>JavaScript</li></ul></dd></div>
+  <div class="wide"><dt>Built with</dt><dd><ul class="tags"><li>Node</li><li>ffmpeg</li><li>VAAPI</li><li>HLS</li><li>Service Worker</li></ul></dd></div>
 </dl>
 <div class="prose">
-<p>A Node media server I wrote for myself: one folder of films and shows, a web page to play them from any device on the network, and a service file so it came back after a reboot.</p>
-<p>It worked, and the reader I built alongside it, NeilaReads, is still running. The video side I stopped maintaining.</p>
+<p>A private video and manga library I wrote and run on my home server: one Node HTTP server with no npm dependencies, about 5,700 lines, serving an installable web app behind a login. It is private, so there is no public link.</p>
+<p>Video plays through adaptive HLS. When the source is already H.264 it is stream-copied at almost no CPU cost, and a 480p rendition is transcoded with ffmpeg on the laptop's Intel GPU through VAAPI, falling back to software encoding for that one job if the GPU path fails. Only one full transcode runs at a time, so a low-power machine stays responsive.</p>
+<p>Thumbnails and hover previews are made with ffmpeg as cards scroll into view, through a small job queue. A background worker can generate them ahead of time, and subtitles with whisper.cpp, at the lowest CPU priority, and it pauses whenever someone is watching. Passwords are hashed with scrypt.</p>
+<p>The manga side became NeilaReads, a reader that can ask a Suwayomi server to fetch new chapters.</p>
 </div>
 
 </article>
