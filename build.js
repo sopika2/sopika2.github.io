@@ -28,14 +28,14 @@ const SRC = path.join(ROOT, "projects");
 const OUT = path.join(ROOT, "docs");
 
 const NAME = "Saekoto";
-const TAGLINE = "Web data tools, self-hosted apps and game mods.";
+const TAGLINE = "Web scraping, self-hosting and game mods.";
 const INTRO =
-  "I build small, sharp tools: bulk checkers that turn a list of domains into clean rows, audits that document a whole website in one run, apps I host myself, and mods people still download. Available for freelance work.";
+  "I build scrapers and data tools, host my own apps on a home server, and make game mods in my free time. I am open to freelance work, especially web scraping and data extraction.";
 const CATEGORIES = [
-  { key: "data", title: "Data tools", blurb: "Checkers, audits and collection jobs for people who need clean rows, not raw pages." },
-  { key: "web", title: "Web work", blurb: "Web apps and sites, from a dependency-free Node server to full-stack Next.js." },
-  { key: "servers", title: "Self-hosting", blurb: "Servers I run myself: containers, tunnels and updates that look after themselves." },
-  { key: "modding", title: "Modding", blurb: "Game mods published on Nexus Mods under the name saekoto." },
+  { key: "data", title: "Data tools", blurb: "Scrapers, checkers and audits that give you clean data instead of raw pages." },
+  { key: "web", title: "Web work", blurb: "Web apps I wrote and still run." },
+  { key: "servers", title: "Self-hosting", blurb: "Things I host myself, set up so they keep running without me." },
+  { key: "modding", title: "Modding", blurb: "Game mods I publish on Nexus Mods as saekoto." },
 ];
 const CONTACT = [
   { label: "Email me", url: "mailto:saekoto@niijimasisters.com" },
@@ -72,7 +72,7 @@ function parse(file) {
 }
 
 const when = (p) =>
-  p.live ? `since ${p.born}` : p.born === p.died ? `${p.born}, retired` : `${p.born} – ${p.died}, retired`;
+  p.live ? `since ${p.born}` : p.born === p.died ? `${p.born}, retired` : `${p.born} to ${p.died}, retired`;
 
 const tags = (list, extra = "") =>
   list.length ? `<ul class="tags${extra}">${list.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : "";
@@ -105,7 +105,7 @@ function page({ title, body, nav }) {
 ${body}
 </main>
 <footer>
-  <p class="foot-text">Available for freelance work.</p>
+  <p class="foot-text">Open to freelance work.</p>
   <p class="links">${CONTACT.map((l) => `<a href="${esc(l.url)}">${esc(l.label)}</a>`).join("\n")}</p>
 </footer>
 </body>
@@ -161,7 +161,7 @@ function project(p) {
 <p class="lede">${esc(p.summary)}</p>
 <dl class="facts">
   <div><dt>Status</dt><dd>${p.live ? "Live" : "Retired"}</dd></div>
-  <div><dt>Years</dt><dd>${esc(p.live ? `${p.born} – now` : p.born === p.died ? p.born : `${p.born} – ${p.died}`)}</dd></div>
+  <div><dt>Years</dt><dd>${esc(p.live ? `since ${p.born}` : p.born === p.died ? p.born : `${p.born} to ${p.died}`)}</dd></div>
   <div><dt>Category</dt><dd>${esc(cat.title)}</dd></div>
   ${p.tech.length ? `<div class="wide"><dt>Built with</dt><dd>${tags(p.tech)}</dd></div>` : ""}
 </dl>

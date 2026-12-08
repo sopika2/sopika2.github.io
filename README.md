@@ -1,4 +1,4 @@
-# Saekoto — projects site
+# Saekoto: projects site
 
 A small portfolio: data tools, web work and game mods, one short page each, with a menu by category. Served by GitHub Pages from the `docs/` folder.
 

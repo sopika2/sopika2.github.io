@@ -22,24 +22,24 @@
 <article class="cat-web">
 <p class="crumb"><a href="index.html#web">Web work</a></p>
 <h1>NeilaReacts</h1>
-<p class="lede">A private streaming server in one dependency-free Node file, with GPU transcoding on a ten-year-old laptop.</p>
+<p class="lede">A private streaming server written in plain Node with no dependencies, with GPU transcoding on a ten-year-old laptop.</p>
 <dl class="facts">
   <div><dt>Status</dt><dd>Live</dd></div>
-  <div><dt>Years</dt><dd>2025 – now</dd></div>
+  <div><dt>Years</dt><dd>since 2025</dd></div>
   <div><dt>Category</dt><dd>Web work</dd></div>
   <div class="wide"><dt>Built with</dt><dd><ul class="tags"><li>Node</li><li>ffmpeg</li><li>VAAPI</li><li>HLS</li><li>Service Worker</li></ul></dd></div>
 </dl>
 <div class="prose">
-<p>A private video and manga library I wrote and run on my home server: one Node HTTP server with no npm dependencies, about 5,700 lines, serving an installable web app behind a login. It is private, so there is no public link.</p>
-<p>Video plays through adaptive HLS. When the source is already H.264 it is stream-copied at almost no CPU cost, and a 480p rendition is transcoded with ffmpeg on the laptop's Intel GPU through VAAPI, falling back to software encoding for that one job if the GPU path fails. Only one full transcode runs at a time, so a low-power machine stays responsive.</p>
-<p>Thumbnails and hover previews are made with ffmpeg as cards scroll into view, through a small job queue. A background worker can generate them ahead of time, and subtitles with whisper.cpp, at the lowest CPU priority, and it pauses whenever someone is watching. Passwords are hashed with scrypt.</p>
-<p>The manga side became NeilaReads, a reader that can ask a Suwayomi server to fetch new chapters.</p>
+<p>NeilaReacts is a private video and manga library that I wrote and run on my home server. It's a single Node HTTP server with no npm dependencies (around 5,700 lines), and it serves an installable web app behind a login. Since it's private, there's no public link.</p>
+<p>Videos play over adaptive HLS. If a video is already H.264, it just gets copied into the stream, which costs almost no CPU. For the 480p version it transcodes with ffmpeg on the laptop's Intel GPU using VAAPI, and if the GPU fails on a video, it falls back to software encoding for that one. Only one full transcode runs at a time, so the laptop stays responsive.</p>
+<p>Thumbnails and hover previews are made with ffmpeg when the cards scroll into view, through a small job queue. There's also a background worker that can make them in advance and generate subtitles with whisper.cpp. It runs at the lowest CPU priority and pauses whenever someone is watching something. Passwords are hashed with scrypt.</p>
+<p>The manga part turned into NeilaReads, a reader that can ask a Suwayomi server to download new chapters.</p>
 </div>
 
 </article>
 </main>
 <footer>
-  <p class="foot-text">Available for freelance work.</p>
+  <p class="foot-text">Open to freelance work.</p>
   <p class="links"><a href="mailto:saekoto@niijimasisters.com">Email me</a>
 <a href="https://github.com/sopika2">GitHub</a>
 <a href="https://apify.com/saekoto">Apify Store</a></p>
